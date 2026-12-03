@@ -1,6 +1,6 @@
 # Music Drop
 
-NanoApps application for the iPod nano 7G (Mid 2015) that rebuilds the
+NanoApps application for the iPod nano 7G that rebuilds the
 on-device music library from files placed in `/Music`. It is a front end to
 the `nanosync-core` library builder; the sync runs on the device and the iPod
 reboots on success so the native Music app reloads the updated library.
@@ -13,8 +13,7 @@ reboots on success so the native Music app reloads the updated library.
   `Dynamic.itdb`, `Extras.itdb`, `Genius.itdb`) and signs `Locations.itdb`
   with the device GUID.
 - Writes a run log to `/Apps/Data/NanoSync/sync.txt`.
-- Reboots the device approximately 1.6 seconds after a successful sync.
-  Failed syncs display an error card with a retry button.
+- Reboots the device to reload the DB into the Music app.
 
 ## Screenshots
 
@@ -34,7 +33,7 @@ reboots on success so the native Music app reloads the updated library.
 
 ## Credits
 
-This app is a UI and integration layer. The library-writing code is not
+This app is a UI and integration layer. The lib-writing code is not
 original to it.
 
 - [NanoApps](https://github.com/nfzerox/NanoApps) (nfzerox) — SDK, LVGL
