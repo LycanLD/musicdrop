@@ -18,13 +18,9 @@ reboots on success so the native Music app reloads the updated library.
 
 ## Screenshots
 
-Idle screen:
-
-![Idle screen](screenshots/screenshot0002.png)
-
-Restarting after a successful sync:
-
-![Restarting screen](screenshots/screenshot0003.png)
+| Idle screen | Restarting after a successful sync |
+|-------------|------------------------------------|
+| ![Idle screen](screenshots/screenshot0002.png) | ![Restarting screen](screenshots/screenshot0003.png) |
 
 ## Contents
 
