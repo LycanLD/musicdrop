@@ -16,6 +16,20 @@ reboots on success so the native Music app reloads the updated library.
 - Reboots the device approximately 1.6 seconds after a successful sync.
   Failed syncs display an error card with a retry button.
 
+## Screenshots
+
+Idle screen:
+
+![Idle screen](screenshots/screenshot0002.png)
+
+Restarting after a successful sync:
+
+![Restarting screen](screenshots/screenshot0003.png)
+
+The same restarting state captured a second time:
+
+![Restarting screen, second capture](screenshots/screenshot0004.png)
+
 ## Contents
 
 | File | Purpose |
