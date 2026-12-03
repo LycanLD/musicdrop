@@ -60,7 +60,7 @@ cd NanoApps
 ./start package musicdrop
 ```
 
-The build produces `apps/musicdrop/build/musicdrop.hbapp` (~724 KB) and a
+The build produces `apps/musicdrop/build/musicdrop.hbapp` (~783 KB) and a
 zip at `build/packages/musicdrop.zip`.
 
 ## Installing
