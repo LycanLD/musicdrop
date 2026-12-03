@@ -79,8 +79,8 @@ zip at `build/packages/musicdrop.zip`.
 
 ## Usage
 
-1. Enter Disk Mode and copy audio files into `/Music`.
-2. Reboot, then open **Music Drop** from the Home screen.
+1. Plug your iPod into your computer and copy audio files into `/Music`.
+2. Then open **Music Drop** from the Home screen.
 3. Tap **TAP TO SYNC**.
 4. On success the application displays a result card and reboots the iPod.
    The new content appears in the native Music app.
